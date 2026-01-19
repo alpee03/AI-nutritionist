@@ -38,5 +38,4 @@ This project focuses on:
 
 ---
 
-## 📂 Project Structure
 
